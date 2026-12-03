@@ -1,0 +1,61 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    font-family: "Outfit", "Poppins", system-ui, sans-serif;
+    font-weight: 500;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.btn__icon {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1em;
+    /* icon scales with the font size */
+}
+
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn:focus-visible {
+    outline: 2px solid #1f7a77;
+    outline-offset: 3px;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Dark – "Add Customer", "Book a Demo" */
+.btn--dark {
+    background: #262626;
+    color: #fff;
+    box-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.35),
+        inset 0 0 10px rgba(255, 255, 255, 0.12);
+}
+
+/* Teal – "Book a Demo" (hero) */
+.btn--teal {
+    background: #1f7a77;
+    color: #fff;
+    box-shadow:
+        0 4px 14px rgba(31, 122, 119, 0.35),
+        inset 0 0 10px rgba(255, 255, 255, 0.18);
+}
+
+/* Light – "Serve Next", "Download App" */
+.btn--light {
+    background: #fff;
+    color: #1a1a1a;
+    border-color: #e3e3e3;
+}

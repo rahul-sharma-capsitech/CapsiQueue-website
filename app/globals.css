@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FCFCFA33;
+  --foreground: #171717;
+  --container-max-width: 1872px;
+  --container-padding-x: 24px;
+  --container-padding-x-mobile: 16px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-poppins);
+  --font-secondary: var(--font-bricolage-grotesque);
+  --animate-marquee: marquee 18s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  background-color: var(--background);
+}
+
+body {
+  position: relative;
+  /* min-height: 100vh; */
+  isolation: isolate;
+  background-repeat: repeat;
+  background-size: 100px 100px;
+  color: var(--foreground);
+  font-family: var(--font-poppins), sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("../public/noise.svg");
+  background-repeat: repeat;
+  opacity: 0.3;
+  /* maps to #0000004D ~ 30% alpha */
+  mix-blend-mode: multiply;
+}

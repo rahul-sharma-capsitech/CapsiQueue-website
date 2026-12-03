@@ -1,0 +1,15 @@
+@layer components {
+  .cq-container {
+    width: 100%;
+    max-width: var(--container-max-width, 1872px);
+    margin-inline: auto;
+    padding-inline: var(--container-padding-x, 24px);
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 767px) {
+    .cq-container {
+      padding-inline: var(--container-padding-x-mobile, 16px);
+    }
+  }
+}
